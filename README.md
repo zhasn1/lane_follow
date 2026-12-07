@@ -1,5 +1,4 @@
 # lane_follow
-A ROS2 package that allows a robot to follow a lane by using a camera to detect the lane and a proportional control node to adjust the robot's speed and steering angle.
 
 ## Dependencies
 - ROS2 Jazzy
