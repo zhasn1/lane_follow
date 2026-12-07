@@ -1,5 +1,3 @@
-# lane_follow
-
 ## Dependencies
 - ROS2 Jazzy
 - opencv-python
