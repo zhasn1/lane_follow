@@ -9,7 +9,7 @@ Make sure you have all dependencies installed and that the ros2 environment is s
 ## Installation
 1. **Clone this repository in your ROS2 workspace:** 
 ```bash
-git clone https://github.umn.edu/hassa844/csci-4551-project.git
+git clone https://github.com/zhasn1/lane_follow.git
 ```
 2. **Build the package:**
 ```bash
