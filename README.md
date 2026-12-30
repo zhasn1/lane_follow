@@ -20,5 +20,5 @@ source install/setup.bash
 ## Running the simulation
 Launch all components using the launch file:
 ```bash
-ros2 launch lane_following_turtlebot3 lane_following.launch.py
+ros2 launch lane_follower_pkg launch_project.py
 ```
